@@ -1,8 +1,22 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.navaconnectapp_wq.twa",
-    "sha256_cert_fingerprints": ["AF:1C:F3:3F:7A:55:52:98:D2:D1:68:3E:0B:FD:B0:39:71:1E:68:DA:39:EC:7F:3B:FA:7F:52:A7:D7:A0:48:88"]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.navaconnectapp.nava",
+      "sha256_cert_fingerprints": [
+        "38:F3:C8:18:4E:75:02:9C:51:13:18:DA:38:FD:31:2A:44:24:93:9B:27:45:6F:99:84:B5:B7:18:1E:4B:B0:66"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.navaconnectapp_wq.twa",
+      "sha256_cert_fingerprints": [
+        "AF:1C:F3:3F:7A:55:52:98:D2:D1:68:3E:0B:FD:B0:39:71:1E:68:DA:39:EC:7F:3B:FA:7F:52:A7:D7:A0:48:88"
+      ]
+    }
   }
-}]
+]
